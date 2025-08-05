@@ -1,0 +1,6 @@
+cloud_provider = "aws"
+environment = "dev"
+aws_region = "us-east-1"
+azure_location = "East US"
+gcp_projcet = "my-gcp-project"
+gcp_region = "us-central1"

@@ -1,0 +1,1 @@
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"compute_aws","Source":"./modules/compute/aws","Dir":"modules/compute/aws"},{"Key":"compute_azure","Source":"./modules/compute/azure","Dir":"modules/compute/azure"}]}
